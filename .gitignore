@@ -1,3 +1,11 @@
 .DS_Store
 *.pyc
 scripts/*.pyc
+
+write_up/*.aux
+write_up/*.log
+write_up/*.fls
+write_up/*.bbl
+write_up/*.blg
+write_up/*.fdb_latexmk
+write_up/*.out
