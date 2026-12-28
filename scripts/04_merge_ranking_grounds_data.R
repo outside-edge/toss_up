@@ -2,7 +2,7 @@
 prepare_matches <- function(raw, grounds, ratings) {
   chosen <- nzchar(trimws(raw$bat_or_bowl)) & !is.na(raw$bat_or_bowl)
   played <- !grepl("No result", raw$outcome, fixed = TRUE)
-  # A missing choice always coincides with a team-two toss in this archive.
+  # Among otherwise eligible matches with no choice, team two always gets toss credit.
   # The recorded outcome can still help bound the effect of missing assignments.
   unknown <- raw[!chosen & !grepl("no result|abandon|cancel|walkover",
                                   raw$outcome, ignore.case = TRUE), ]
