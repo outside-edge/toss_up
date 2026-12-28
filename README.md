@@ -21,7 +21,9 @@ Rscript --vanilla tests/matches.R
 (cd write_up && latexmk -pdf -halt-on-error cricket.tex)
 ~~~
 
-[Results](results/gaps.csv) include the group estimates, differences, standard errors, two-sided normal tests and bootstrap intervals. Each bootstrap draw resamples whole matches within each group. Difference subtracts the second group from the first in each panel. The [home toss counts](results/home.csv) use the country of the ground. The [umpiring periods](results/umpires.csv) use the designated home team in Tests. [Margins of victory](results/margins.csv) condition on winning and on how the margin was reported.
+[Results](results/gaps.csv) include the group estimates, differences, standard errors, two-sided normal tests and bootstrap intervals. Each bootstrap draw resamples whole matches within each group. Difference subtracts the second group from the first in each panel. In the sample rows, `Unmarked` excludes matches flagged as women's or youth matches. `Both` also requires a documented result. The `unmarked_revision` rows use this latter sample. D/L means that the result names the Duckworth–Lewis method. A revised target alone does not establish which method was used.
+
+The [home toss counts](results/home.csv) use the country of the ground. The [umpiring periods](results/umpires.csv) use the designated home team in Tests. [Margins of victory](results/margins.csv) condition on winning and on how the margin was reported.
 
 #### Authors
 
